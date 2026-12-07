@@ -51,8 +51,8 @@ flowchart TB
 | Step | What happens | Why it matters |
 |---|---|---|
 | **Intake** | One round of questions: audience, mood, light or dark, brand colors, the one memorable element, device, taboos. | You answer once. No "quick question" in the middle of the build. |
-| **Research** | 3 to 4 inspiration sources, rotated against the log of past projects. Real products next to your category, not just gallery front pages. | The single biggest cause of samey output is using the same two favorite galleries. |
-| **Directions** | 2 to 3 clearly different directions, each rendered as an actual image with real imagery and its core motion, with sources, fonts, colors and floor plan named. A product gets a screen list to approve too. | You react to pictures, not to adjectives. "Colors from A, layout from B" is a valid answer. |
+| **Research** | Real screens of the best products in your category as the bar, plus 3 to 4 style sources rotated against the log of past projects. | Rotating galleries stops samey output; the fixed bar stops concepts that do not look like a real product. |
+| **Directions** | 2 to 3 clearly different directions, each rendered as an actual image (real imagery on websites, platform fidelity in apps) with its core motion, next to the real screen it is measured against, with sources, fonts, colors and floor plan named. A product gets a screen list to approve too. | You react to pictures, not to adjectives. "Colors from A, layout from B" is a valid answer. |
 | **Build** | The chosen direction gets built end to end. Open questions are decided in its spirit and listed at the end. | Flow for the agent, no babysitting for you. |
 | **Verify** | Design critique, accessibility and contrast audit, desktop and phone screenshots, your standing rules. | "Done" means looked at, not just compiled. |
 | **Learn** | Your praise and criticism go into your taste profile, word for word. | Project five starts where project four ended. |

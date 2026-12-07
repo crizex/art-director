@@ -5,7 +5,9 @@ description: A personal art director for every interface you build, from landing
 
 # Art Director
 
-Goal: the user gets what they mean, not a remix of whatever was built last.
+Goal: the user gets what they mean, not a remix of whatever was built last. **Fit comes first**: the
+design has to suit the product and hold up next to the best real products of its kind. Novelty is a
+veto against the user's own earlier work, never a goal of its own.
 All questions happen **at the start**. After the user picks a direction, building runs without interruptions.
 
 ## The taste profile
@@ -69,6 +71,7 @@ Ask whether the thing already has an approved look: a live website, a sibling ap
 - **One component inside an existing design** (a banner, a dialog, a new card): no direction round.
   Build it in the existing system, show it, adjust.
 - **A new product**: the patterns in `taste.md` came from other products. They are no default look.
+  Unrelated products of the same user are no family: only a shared brand makes a sibling.
   Reusing the look of one product for an unrelated one (the dark dashboard style for a playful
   consumer app) gets rejected.
 
@@ -77,17 +80,28 @@ Ask whether the thing already has an approved look: a live website, a sibling ap
 Every new screen or product gets fresh research, small ones too. Only follow-up rounds on a chosen
 direction may reuse the sources of the round before.
 
+Two different things come out of research, and only one of them rotates:
+- **The bar**: real screens of the best products in the category (for a todo app the platform's own
+  reminders app and the top three in the store). It is the same every time and may be looked at in
+  every project. For apps and daily tools, start here: a screen library with many narrow searches
+  (one screen type per search), or the store screenshots. Marketing tiles with headlines and tilted
+  phones are not screens; crop the screen out or find another one. From the real screens, write a
+  short **craft list**: system bars and safe areas, navigation and sheet components, system font and
+  sizes, row anatomy, icon style, how much color and space they use.
+- **Style inspiration**: galleries and brands that give a direction its character. This is what rotates.
+
 1. Read `log.md`: which sources did the last 3 projects use?
 2. Pick **3 to 4 sources** from `sources.md`:
    - at least 2 from the matching category (web, app, dashboard, components),
    - at least 1 that does **not** appear in the last 3 log entries,
    - no source is mandatory. Favorites are exactly how every project ends up looking the same.
-3. Galleries alone produce gallery averages. Also look at **real products next to the category**:
+3. Galleries alone produce gallery averages. For websites and brand moments, also look at **real products next to the category**:
    for a meditation app, look at premium audio and journaling brands; for a compliance tool, at banking
    and legal software. Then look for a **motif** in the product name or the scene where it is used.
    Motifs belong on websites and brand moments. Tools and apps the user works in every day get their
    character from light, type, color and motion instead; a metaphor dressed over a work tool reads as
-   playful or gimmicky.
+   playful or gimmicky. Sources far from the category (hardware, print, objects) are spice for a website,
+   not a template for an app: an app built from them stops looking like an app.
 4. On each source, search for **the same kind of product or screen**. Do not skim the front page.
    JavaScript-heavy galleries need a real browser (Playwright or similar). Save screenshots to a scratch folder.
 5. Add matching images from `references/`. The user's own finds outweigh any gallery.
@@ -97,7 +111,10 @@ direction may reuse the sources of the round before.
 ## 3. Show directions, the user picks
 
 2 to 3 **clearly different** directions, each as a real image: a small HTML sketch of the most important
-screen, screenshotted, or rendered side by side. For each direction:
+screen, screenshotted, or rendered side by side. Directions may share one look and differ in floor plan;
+then say so plainly instead of selling them as separate designs. They never change the feature set: no
+limits, single controls or mechanics invented to make a direction look new, and every claim about
+features on the overview is checked against the feature list. For each direction:
 
 - one sentence on what you understood,
 - where the inspiration came from (source and the concrete find, linked),
@@ -106,8 +123,12 @@ screen, screenshotted, or rendered side by side. For each direction:
 
 Sketch at the level of the final result, not as a wireframe. Directions with flat shapes, no images
 and no motion read as generic and get rejected, even with a clever floor plan:
-- **real imagery**: photos, products, people or textures, generated with an image model when one
-  is available, never grey boxes or flat SVG stand-ins,
+- **real imagery** on websites and brand pages: photos, products, people or textures, generated with an
+  image model when one is available, never grey boxes or flat SVG stand-ins,
+- **platform fidelity** in apps and tools, which replaces imagery there: the craft list from step 2,
+  real-looking content (names, dates, amounts from the domain), a proper icon set, no explanatory text
+  where a real app would just have controls. Show app screens as clearly marked device mockups with the
+  system status bar, so they can be judged next to real screens,
 - **the core motion** of each direction (the intro, the hero effect, the one transition that carries it),
   shown as a short clip or contact sheet next to the still (`scripts/record.mjs <sketch.html> <out> --still 6`).
   Dose it by the brand's register: consumer and lifestyle brands can carry a lot of motion, while
@@ -115,8 +136,9 @@ and no motion read as generic and get rejected, even with a clever floor plan:
   else still. Too much movement makes a serious company look unserious.
 
 A motif alone is not a direction. Header, tabs, table and cards with a motif painted on still read as
-"generic AI". At least one direction needs a floor plan that differs from the default layout, and each
-floor plan must match the sketch it came from.
+"generic AI". On websites, at least one direction needs a floor plan that differs from the default layout.
+Platform apps are different: a floor plan the good apps of the category share is allowed, because users
+know it. Each floor plan must match the sketch it came from.
 
 If `taste.md` has a "Patterns" section, let one direction follow it and at least one deliberately
 break it, so a known preference does not become the next monoculture.
@@ -126,10 +148,16 @@ it needs. Include everything the website or brief promises, plus the dull parts 
 (settings, users and roles, admin, empty and error states, onboarding). `checklist.design` lists what
 common screen types need. Missing screens found after the build cost a full round each.
 
-Before showing anything, two checks on the sketches themselves:
-- **Measure against the bar.** Put the strongest find from step 2 next to each direction, at the same
-  size. If a sketch looks plainly weaker than the reference beside it, redo it before the user sees it.
-  Show the pairs to the user too: it tells them where each idea came from and keeps you honest.
+Before showing anything, three checks on the sketches themselves:
+- **Measure against the bar.** Put the strongest real screen from step 2 next to each sketch, at the same
+  size, and open every pair yourself. If a sketch looks plainly weaker than the reference beside it, or
+  does not look like a real product of its kind, redo it before the user sees it. Show the pairs to the
+  user too: it tells them where each idea came from and keeps you honest.
+- **Kinship veto, checked in the files.** Search `log.md`, `taste.md` and `drafts/` for each direction's
+  accent and background hex values (and near neighbours), its fonts and its component kit. A match with
+  an earlier product of the user removes it. Memory is not enough: a colour picked as "fresh" is often
+  one from a project two months ago. The veto covers colour, type and components; it does not demand a
+  new floor plan or mechanism.
 - **Run the slop detector early.** If a design review skill with a detector is installed, run it on
   every sketch now, not only on the final build, and fix what it finds. A generic first round costs a
   whole round.
@@ -183,6 +211,11 @@ Standing rules (extend them in the user's `taste.md`):
   did. Run `scripts/check-sources.mjs` on the bundled and the user's `sources.md` at the same time and
   update the access notes. Change your own approach from what the review shows, not from one project.
 - A rule the user states ("never X", "always Y") goes under "Standing rules".
+- **After a rejected round**, write down before the next one what must stay and what must change, and
+  check that the new rule does not overshoot. A correction applied at full force ("never anything seen
+  before") breaks what was right ("it should look like a real app"). Re-read the user's earlier
+  complaints: they often repeat the same wish in other words. After two rejected rounds, ask the user
+  for one real product they would like this to feel like, and measure against it.
 - Once "Liked" has 5 or more rows, keep a short **"Patterns"** section in `taste.md`: what the liked
   results share (background, accent, type, motion), each point backed by the rows it comes from.
   Mark it as derived. It is the only place where your own reading goes, and it is revised whenever

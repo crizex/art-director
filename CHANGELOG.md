@@ -2,6 +2,27 @@
 
 Every release is also published on the [releases page](https://github.com/crizex/art-director/releases).
 
+## 1.5.0
+
+- Fit comes first. The design has to suit the product and hold up next to the best real products of
+  its kind; novelty is only a veto against your own earlier work, never a goal of its own.
+- Research now separates the bar from style inspiration. The bar is real screens of the best apps in
+  the category, looked at every time; only style sources rotate. Store marketing tiles do not count as
+  screens. A short craft list (system bars, components, system font, row anatomy, icons) is written
+  from the real screens.
+- Apps and daily tools get platform fidelity instead of the imagery rule for websites: proper icons,
+  domain content, no explanatory text, screens shown as marked device mockups next to real ones.
+  A floor plan shared by the good apps of a category is allowed for apps; websites still need one
+  direction off the default layout. Sources far from the category stay spice for websites.
+- Directions never change the feature set to look new, and directions that share one look and differ
+  only in floor plan are presented as such.
+- New check before showing: the kinship veto searches the log, taste file and drafts for each
+  direction's colors (with near neighbours), fonts and components, instead of trusting memory.
+  Every sketch-and-reference pair is opened before the user sees it.
+- After a rejected round, write down what stays and what changes, and check that the new rule does not
+  overshoot. After two rejected rounds, ask for one real product the result should feel like.
+- Unrelated products of the same user are no family; only a shared brand makes a sibling.
+
 ## 1.4.0
 
 - Directions are sketched at the level of the final result: real or generated imagery instead of
